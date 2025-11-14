@@ -1,0 +1,67 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "login": "admin",
+      "password": "hashed_password_here",
+      "nombres": "Super",
+      "apellidos": "Administrador",
+      "tipoDocumento": 1,
+      "numeroDocumento": "123456789",
+      "genero": "M",
+      "email": "admin@system.com",
+      "telefono": "3001234567",
+      "rol": 1,
+      "fechaNacimiento": "1990-01-01",
+      "foto": "",
+      "estado": true,
+      "fechaCreacion": "2024-01-01T00:00:00Z",
+      "usuarioCreacion": "system"
+    }
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "nombre": "Super Administrador",
+      "descripcion": "Acceso total al sistema",
+      "estado": true,
+      "fechaCreacion": "2024-01-01T00:00:00Z",
+      "usuarioCreacion": "system"
+    },
+    {
+      "id": 2,
+      "nombre": "Administrador",
+      "descripcion": "Administrador del sistema",
+      "estado": true,
+      "fechaCreacion": "2024-01-01T00:00:00Z",
+      "usuarioCreacion": "system"
+    }
+  ],
+  "tiposDocumento": [
+    {
+      "id": 1,
+      "nombre": "Cédula de Ciudadanía",
+      "descripcion": "CC",
+      "estado": true,
+      "fechaCreacion": "2024-01-01T00:00:00Z",
+      "usuarioCreacion": "system"
+    },
+    {
+      "id": 2,
+      "nombre": "Cédula de Extranjería",
+      "descripcion": "CE",
+      "estado": true,
+      "fechaCreacion": "2024-01-01T00:00:00Z",
+      "usuarioCreacion": "system"
+    },
+    {
+      "id": 3,
+      "nombre": "Tarjeta de Identidad",
+      "descripcion": "TI",
+      "estado": true,
+      "fechaCreacion": "2024-01-01T00:00:00Z",
+      "usuarioCreacion": "system"
+    }
+  ],
+  "sesiones": []
+}
